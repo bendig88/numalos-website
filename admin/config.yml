@@ -335,7 +335,7 @@ collections:
       - label: With more than 55 years in the industry, Krebs ...
         name: t012
         widget: text
-      - label: We have worked with FLSmidth Krebs since 2006, ...
+      - label: 'Separators: points (one per line)'
         name: t013
         widget: text
       - label: Request a quote
@@ -350,7 +350,7 @@ collections:
       - label: Pel-Tec Ripple Mill
         name: t023
         widget: string
-      - label: From Australia, Pel-Tec is a pioneer of Ripple ...
+      - label: 'Nozzle Separators: paragraph'
         name: t024
         widget: text
       - label: Ask about ripple mills
@@ -374,7 +374,7 @@ collections:
       - label: 'Belt Press: paragraph'
         name: t041
         widget: text
-      - label: 'Belt Press: bullet points'
+      - label: 'Belt Press: points (one per line)'
         name: t042
         widget: text
       - label: 'Belt Press: quote button'
@@ -392,6 +392,12 @@ collections:
       - label: 'Nozzle Separators: Flottweg logo'
         name: img10
         widget: image
+      - label: 'Nozzle Separators: Flottweg link'
+        name: t046
+        widget: string
+      - label: 'Nozzle Separators: points (one per line)'
+        name: t045
+        widget: text
     - label: Divisions page
       name: divisions
       widget: object
